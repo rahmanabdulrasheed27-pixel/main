@@ -1,8 +1,3 @@
-Here's the full README content — just copy everything between the lines:
-
----
-
-```markdown
 <h1 align="center">Hi, I'm Sheik Rahman Abdul Rasheed 👋</h1>
 
 <p align="center">
@@ -137,14 +132,3 @@ Infrastructure-as-Code templates for provisioning a complete GCP data platform a
 <p align="center">
   <i>"Building data pipelines that turn raw telecom events into business intelligence — one BigQuery table at a time."</i>
 </p>
-```
-
----
-
-**Steps to paste it:**
-1. Go to your GitHub repo → click the `README.md` file → click the ✏️ pencil (Edit) icon
-2. Select all existing content → delete it
-3. Paste everything above
-4. Click **Commit changes**
-
-Done! 🚀
